@@ -17,7 +17,7 @@ accent_image: /assets/img/background/grandcanyon.jpg
     E.&nbsp;Kuhn, D.&nbsp;Dolinina, M.&nbsp;Kantner, U.&nbsp;Bandelow, A.&nbsp;Schenk and H.&nbsp;Wenzel:
     Coupled tunneling and optical modeling of multijunction laser diodes: The roles of spatial hole burning and tunneling parameters.
     <i>Phys. Rev. Applied</i> <b>XX</b>, XXXXX (2026, to appear)<br />
-    <a href="https://doi.org/10.1103/kmxd-pl3c" target="_blank">DOI: 10.1103/kmxd-pl3c</a> (preprint: <a href="10.20347/WIAS.PREPRINT.3327">WIAS Preprint 3327</a>)
+    <a href="https://doi.org/10.1103/kmxd-pl3c" target="_blank">DOI: 10.1103/kmxd-pl3c</a> (preprint: <a href="https://doi.org/10.20347/WIAS.PREPRINT.3327">WIAS Preprint 3327</a>)
     </li>  
     <li>
     A.&nbsp;Thayil, L.&nbsp;Ermoneit, L.&nbsp;R.&nbsp;Schreiber, T.&nbsp;Koprucki and M.&nbsp;Kantner:
